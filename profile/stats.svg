@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Kiichi Tachibana's GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Stars Earned: 19, Total Commits  : 20027, Total PRs: 1669, Total Issues: 613, Contributed to (last year): 16</desc>
+        <desc id="descId">Total Stars Earned: 19, Total Commits  : 20029, Total PRs: 1672, Total Issues: 613, Contributed to (last year): 16</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 67.92919657735553;
+        stroke-dashoffset: 67.92919652281206;
       }
     }
   
